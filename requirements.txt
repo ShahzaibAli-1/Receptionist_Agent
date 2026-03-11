@@ -1,0 +1,21 @@
+# ─── Audio I/O ────────────────────────────────────────────────────────────────
+sounddevice>=0.4.6          # Cross-platform microphone recording & playback
+numpy>=1.24.0               # Audio array manipulation
+soundfile>=0.12.1           # WAV encoding for STT upload
+
+# ─── Speech-to-Text ───────────────────────────────────────────────────────────
+groq>=0.9.0                 # Groq API — Whisper STT + LLaMA LLM
+
+# ─── LLM Brain ────────────────────────────────────────────────────────────────
+# Groq SDK above also powers the LLM chat.
+
+# ─── Text-to-Speech ─────────────────────────────────────────────────────────────
+edge-tts>=6.1.9             # Free Microsoft neural TTS — ur-PK-UzmaNeural voice
+pygame>=2.5.2               # MP3 audio playback
+
+# ─── UI ────────────────────────────────────────────────────────────────────
+customtkinter>=5.2.0        # Modern themed Tkinter widgets
+pillow>=9.0.0               # Image support for UI
+
+# ─── Utilities ─────────────────────────────────────────────────────────────────
+python-dotenv>=1.0.0        # Load API keys from .env file
